@@ -1,0 +1,6 @@
+{
+  "name": "Skill Evidence Verification System",
+  "description": "Placement cell platform for verifying student technical skills across resumes, certificates, GitHub repositories, and source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
